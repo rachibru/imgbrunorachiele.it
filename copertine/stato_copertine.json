@@ -1,0 +1,107 @@
+{
+  "corriere-della-sera": {
+    "hash": "e3863b5d9b27bc2d5683f5a9083bd127",
+    "date_iso": "2026-12-18",
+    "date_str": "18/12/2026"
+  },
+  "la-repubblica": {
+    "hash": "18884a719a03865e9150323f94a8cf74",
+    "date_iso": "2026-12-18",
+    "date_str": "18/12/2026"
+  },
+  "la-stampa": {
+    "hash": "3a2788addd869b7d0a0f7771cb694855",
+    "date_iso": "2026-12-18",
+    "date_str": "18/12/2026"
+  },
+  "il-sole-24-ore": {
+    "hash": "42b38b5293ce56f1e5919e48ee2f4f6c",
+    "date_iso": "2026-12-18",
+    "date_str": "18/12/2026"
+  },
+  "libero-quotidiano": {
+    "hash": "f1c33c79fb7e53b5418b5cb40c6b1bb6",
+    "date_iso": "2026-12-18",
+    "date_str": "18/12/2026"
+  },
+  "il-giornale": {
+    "hash": "aec05b95709bb59fca375537aca32360",
+    "date_iso": "2026-12-18",
+    "date_str": "18/12/2026"
+  },
+  "il-fatto-quotidiano": {
+    "hash": "83b3ae875a4b2950185164b4edce8f4b",
+    "date_iso": "2026-12-18",
+    "date_str": "18/12/2026"
+  },
+  "la-verita": {
+    "hash": "c3665eeac60d0575ad4da7d88cfd9873",
+    "date_iso": "2026-12-18",
+    "date_str": "18/12/2026"
+  },
+  "il-tempo": {
+    "hash": "a89ce64600d5d727328f3a8be7e842a4",
+    "date_iso": "2026-12-18",
+    "date_str": "18/12/2026"
+  },
+  "domani": {
+    "hash": "20a194198bfc8b938a87adab2654cdff",
+    "date_iso": "2026-12-18",
+    "date_str": "18/12/2026"
+  },
+  "qn-quotidiano-nazionale": {
+    "hash": "1a31460a0ca3ec0e5fb62f8bf0b956b0",
+    "date_iso": "2026-12-18",
+    "date_str": "18/12/2026"
+  },
+  "il-secolo-xix": {
+    "hash": "693fdd375f30fe4beca9c58ff79aee4c",
+    "date_iso": "2026-12-18",
+    "date_str": "18/12/2026"
+  },
+  "gazzetta-del-sud": {
+    "hash": "608dbc2334361f22f57d5d6b6cb76d20",
+    "date_iso": "2026-12-18",
+    "date_str": "18/12/2026"
+  },
+  "the-new-york-times": {
+    "hash": "f7676393e6910e07e00ebb1389993018",
+    "date_iso": "2026-12-18",
+    "date_str": "18/12/2026"
+  },
+  "the-washington-post": {
+    "hash": "e0cd4dacff3ab27411fdc257aca47690",
+    "date_iso": "2026-12-18",
+    "date_str": "18/12/2026"
+  },
+  "financial-times": {
+    "hash": "fc4a4710771b45da975685db9c805e25",
+    "date_iso": "2026-12-18",
+    "date_str": "18/12/2026"
+  },
+  "le-figaro": {
+    "hash": "2b3a956041b245a8300aa29ad34c813c",
+    "date_iso": "2026-12-18",
+    "date_str": "18/12/2026"
+  },
+  "le-monde": {
+    "hash": "161b402dcc492cb055817bdbee39d6d0",
+    "date_iso": "2026-12-18",
+    "date_str": "18/12/2026"
+  },
+  "el-pais": {
+    "hash": "3674a971800a23dda4d52981bf0d50fa",
+    "date_iso": "2026-12-18",
+    "date_str": "18/12/2026"
+  },
+  "el-mundo": {
+    "hash": "5aeaf383aafcca5a07e9e83363243028",
+    "date_iso": "2026-12-18",
+    "date_str": "18/12/2026"
+  },
+  "abc-es": {
+    "hash": "033977f89acb8a6b05a9633abecc6d19",
+    "date_iso": "2026-12-18",
+    "date_str": "18/12/2026"
+  }
+}

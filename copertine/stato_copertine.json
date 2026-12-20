@@ -1,8 +1,8 @@
 {
   "corriere-della-sera": {
-    "hash": "20a88d330e2e221b6a54c9d4ae2de247",
-    "date_iso": "2026-12-19",
-    "date_str": "19/12/2026"
+    "hash": "45321a08a719625faee3a71a38107d31",
+    "date_iso": "2026-12-20",
+    "date_str": "20/12/2026"
   },
   "la-repubblica": {
     "hash": "3b1d392ba7a06c0b359f60d7088c9d0b",
@@ -50,9 +50,9 @@
     "date_str": "20/12/2026"
   },
   "qn-quotidiano-nazionale": {
-    "hash": "872300fabb3e8ea9ad727156949622f3",
-    "date_iso": "2026-12-19",
-    "date_str": "19/12/2026"
+    "hash": "e88d794f153f5431a53b1be775bc69bc",
+    "date_iso": "2026-12-20",
+    "date_str": "20/12/2026"
   },
   "il-secolo-xix": {
     "hash": "0b3831704951816371227d313954551e",
@@ -60,9 +60,9 @@
     "date_str": "20/12/2026"
   },
   "gazzetta-del-sud": {
-    "hash": "d2c159c87410e82343eb12f2a035b95b",
-    "date_iso": "2026-12-19",
-    "date_str": "19/12/2026"
+    "hash": "294c7cae8e5ccb3416bdce76b46b14e1",
+    "date_iso": "2026-12-20",
+    "date_str": "20/12/2026"
   },
   "the-new-york-times": {
     "hash": "d053ed5221f718705e40dec7fc637601",
@@ -100,8 +100,8 @@
     "date_str": "20/12/2026"
   },
   "abc-es": {
-    "hash": "7bb737350d0a9ece27f93608075c1f2b",
-    "date_iso": "2026-12-19",
-    "date_str": "19/12/2026"
+    "hash": "ef006ee6fc5ecd279b78738fc84f8def",
+    "date_iso": "2026-12-20",
+    "date_str": "20/12/2026"
   }
 }

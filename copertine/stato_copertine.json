@@ -65,14 +65,14 @@
     "date_str": "21/12/2026"
   },
   "the-new-york-times": {
-    "hash": "001f71a7936715719c4dc9a71abcaaf2",
-    "date_iso": "2026-12-20",
-    "date_str": "20/12/2026"
+    "hash": "c5668caacebd7ddbe769266ba9330df5",
+    "date_iso": "2026-12-21",
+    "date_str": "21/12/2026"
   },
   "the-washington-post": {
-    "hash": "4dff7f93b2dd5c3a1bbd26a91b5d186e",
-    "date_iso": "2026-12-20",
-    "date_str": "20/12/2026"
+    "hash": "961276c92f5bda17f050ee51600b7c98",
+    "date_iso": "2026-12-21",
+    "date_str": "21/12/2026"
   },
   "financial-times": {
     "hash": "da296bdd7b6f4afba4add9897a085dc7",
@@ -95,12 +95,12 @@
     "date_str": "21/12/2026"
   },
   "el-mundo": {
-    "hash": "3fc04cb4ae31c9593dbaf2d355ae212f",
+    "hash": "eac758515cb53d76ae8ff3f8dad4cbc0",
     "date_iso": "2026-12-21",
     "date_str": "21/12/2026"
   },
   "abc-es": {
-    "hash": "331b5ac831568e96350018b676fc012c",
+    "hash": "3b912676380145c80bb7086aacfca8f4",
     "date_iso": "2026-12-21",
     "date_str": "21/12/2026"
   }

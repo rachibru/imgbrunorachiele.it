@@ -65,14 +65,14 @@
     "date_str": "24/12/2026"
   },
   "the-new-york-times": {
-    "hash": "10485b03667819897a8ab83df72508d0",
-    "date_iso": "2026-12-24",
-    "date_str": "24/12/2026"
+    "hash": "2886480a7721cbe2106708d30c62e54f",
+    "date_iso": "2026-12-25",
+    "date_str": "25/12/2026"
   },
   "the-washington-post": {
-    "hash": "ae9aa580bdefda9a48a20861036a367c",
-    "date_iso": "2026-12-24",
-    "date_str": "24/12/2026"
+    "hash": "a0f2e48c48fb76ef7120181367207173",
+    "date_iso": "2026-12-25",
+    "date_str": "25/12/2026"
   },
   "financial-times": {
     "hash": "fb4e0d85f34f3c276e52c84ce0671e26",
@@ -95,7 +95,7 @@
     "date_str": "25/12/2026"
   },
   "el-mundo": {
-    "hash": "381486a9330e522e39d94c2140d88140",
+    "hash": "4eeaba15efca0f484a0aa21fffb3b7cf",
     "date_iso": "2026-12-25",
     "date_str": "25/12/2026"
   },

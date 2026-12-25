@@ -85,14 +85,14 @@
     "date_str": "24/12/2026"
   },
   "le-monde": {
-    "hash": "de62d796db4177712df13109882aefbf",
-    "date_iso": "2026-12-23",
-    "date_str": "23/12/2026"
+    "hash": "340d5070abba848296f84bae9c5d0dc6",
+    "date_iso": "2026-12-25",
+    "date_str": "25/12/2026"
   },
   "el-pais": {
-    "hash": "2e2f86b4f6d70f740425ed5366b86e24",
-    "date_iso": "2026-12-24",
-    "date_str": "24/12/2026"
+    "hash": "f059dc98564135c81f607e3b00972a04",
+    "date_iso": "2026-12-25",
+    "date_str": "25/12/2026"
   },
   "el-mundo": {
     "hash": "381486a9330e522e39d94c2140d88140",
@@ -100,8 +100,8 @@
     "date_str": "25/12/2026"
   },
   "abc-es": {
-    "hash": "072d63bf218d0b654c6e22ac340c0ca0",
-    "date_iso": "2026-12-24",
-    "date_str": "24/12/2026"
+    "hash": "745f7aef6f779f58cb3fc87910696349",
+    "date_iso": "2026-12-25",
+    "date_str": "25/12/2026"
   }
 }

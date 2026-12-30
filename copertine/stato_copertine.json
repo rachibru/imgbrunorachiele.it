@@ -15,19 +15,19 @@
     "date_str": "30/12/2026"
   },
   "il-sole-24-ore": {
-    "hash": "7c9c8fc6094caa60fd8c6a607778aec3",
-    "date_iso": "2026-12-30",
-    "date_str": "30/12/2026"
+    "hash": "bed23a4e741fd5e8672c08e911b0c065",
+    "date_iso": "2026-12-31",
+    "date_str": "31/12/2026"
   },
   "libero-quotidiano": {
-    "hash": "53ca7b586653b28aff9df74dccb3b149",
-    "date_iso": "2026-12-30",
-    "date_str": "30/12/2026"
+    "hash": "1d8dbf989f45849d63b3fd42670a4d81",
+    "date_iso": "2026-12-31",
+    "date_str": "31/12/2026"
   },
   "il-giornale": {
-    "hash": "6fb8082168a79a4f122f8a9c3cfe207d",
-    "date_iso": "2026-12-30",
-    "date_str": "30/12/2026"
+    "hash": "ac6c2494787378c219f595512c67c9bd",
+    "date_iso": "2026-12-31",
+    "date_str": "31/12/2026"
   },
   "il-fatto-quotidiano": {
     "hash": "db8d2fa9724695bbca698492cb33af2e",
@@ -40,14 +40,14 @@
     "date_str": "30/12/2026"
   },
   "il-tempo": {
-    "hash": "153787d30156fc3a06e81b844eb8ec19",
-    "date_iso": "2026-12-30",
-    "date_str": "30/12/2026"
+    "hash": "ac3fc4146809d55a5578eab9dc6131b4",
+    "date_iso": "2026-12-31",
+    "date_str": "31/12/2026"
   },
   "domani": {
-    "hash": "8947001af98c9ff1119f199db11b577c",
-    "date_iso": "2026-12-30",
-    "date_str": "30/12/2026"
+    "hash": "735eedf3a2bfd162e8bc0d86a79603e9",
+    "date_iso": "2026-12-31",
+    "date_str": "31/12/2026"
   },
   "qn-quotidiano-nazionale": {
     "hash": "7872c5fa25d2a295cf7705e33c6ae5ee",
@@ -75,14 +75,14 @@
     "date_str": "30/12/2026"
   },
   "financial-times": {
-    "hash": "4ddfcbcd9a4338d84430cce6574e4793",
-    "date_iso": "2026-12-30",
-    "date_str": "30/12/2026"
+    "hash": "9b8a7e00fc9404328159435912fb76fa",
+    "date_iso": "2026-12-31",
+    "date_str": "31/12/2026"
   },
   "le-figaro": {
-    "hash": "c65715b6f4f086860830f278bd35a9e7",
-    "date_iso": "2026-12-30",
-    "date_str": "30/12/2026"
+    "hash": "4a364af3e41b0b8c18e06bcdec1024e7",
+    "date_iso": "2026-12-31",
+    "date_str": "31/12/2026"
   },
   "le-monde": {
     "hash": "c875983b2727c12ff14997074dece471",
@@ -95,9 +95,9 @@
     "date_str": "30/12/2026"
   },
   "el-mundo": {
-    "hash": "e388a8be305f861357e707788717a8a3",
-    "date_iso": "2026-12-30",
-    "date_str": "30/12/2026"
+    "hash": "e48cf2def8c24f3c74adac5dc9ccb02c",
+    "date_iso": "2026-12-31",
+    "date_str": "31/12/2026"
   },
   "abc-es": {
     "hash": "8105e9e96fd10b7fed52fd8636bf0f6e",

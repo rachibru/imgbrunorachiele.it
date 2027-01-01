@@ -15,19 +15,19 @@
     "date_str": "31/12/2026"
   },
   "il-sole-24-ore": {
-    "hash": "bed23a4e741fd5e8672c08e911b0c065",
-    "date_iso": "2026-12-31",
-    "date_str": "31/12/2026"
+    "hash": "f085bc05d2ba6e2249055ed3aa357a34",
+    "date_iso": "2027-01-02",
+    "date_str": "02/01/2027"
   },
   "libero-quotidiano": {
-    "hash": "1d8dbf989f45849d63b3fd42670a4d81",
-    "date_iso": "2026-12-31",
-    "date_str": "31/12/2026"
+    "hash": "4e501f3db80e508a790c1c61b9653a58",
+    "date_iso": "2027-01-02",
+    "date_str": "02/01/2027"
   },
   "il-giornale": {
-    "hash": "fe2771f21653930dc3d8963d2b8f6e24",
-    "date_iso": "2026-12-31",
-    "date_str": "31/12/2026"
+    "hash": "2318aa68ccd8966316545e9bfbb1f0ec",
+    "date_iso": "2027-01-02",
+    "date_str": "02/01/2027"
   },
   "il-fatto-quotidiano": {
     "hash": "f19377c70dd058426f0e0af41af8faad",
@@ -40,14 +40,14 @@
     "date_str": "31/12/2026"
   },
   "il-tempo": {
-    "hash": "ac3fc4146809d55a5578eab9dc6131b4",
-    "date_iso": "2026-12-31",
-    "date_str": "31/12/2026"
+    "hash": "3d4f3c918c0e96c8f62dccababf507f5",
+    "date_iso": "2027-01-02",
+    "date_str": "02/01/2027"
   },
   "domani": {
-    "hash": "735eedf3a2bfd162e8bc0d86a79603e9",
-    "date_iso": "2026-12-31",
-    "date_str": "31/12/2026"
+    "hash": "1ec2aaf29d096c8e5c63378b6ef4fecf",
+    "date_iso": "2027-01-02",
+    "date_str": "02/01/2027"
   },
   "qn-quotidiano-nazionale": {
     "hash": "a5beb38d664b2c96d9c0b5cbf3518bfc",
@@ -80,9 +80,9 @@
     "date_str": "31/12/2026"
   },
   "le-figaro": {
-    "hash": "3791b12de7bbbf56c938dbf4d45f20f9",
-    "date_iso": "2026-12-31",
-    "date_str": "31/12/2026"
+    "hash": "3d2774c0800034e8995a05fa45bdf866",
+    "date_iso": "2027-01-02",
+    "date_str": "02/01/2027"
   },
   "le-monde": {
     "hash": "c7cf8fd2d6fba7b8f711ef09b862c879",
@@ -95,9 +95,9 @@
     "date_str": "31/12/2026"
   },
   "el-mundo": {
-    "hash": "ae0518b70523fef666b74477ab808fe9",
-    "date_iso": "2027-01-01",
-    "date_str": "01/01/2027"
+    "hash": "1df7c4efa67ebf6d94f3f3195969ff94",
+    "date_iso": "2027-01-02",
+    "date_str": "02/01/2027"
   },
   "abc-es": {
     "hash": "8c6b49c36c1aae678721bd1d33e736a9",
